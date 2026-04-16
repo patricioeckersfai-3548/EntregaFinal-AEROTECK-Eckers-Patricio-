@@ -463,11 +463,11 @@ formPasajero.addEventListener("submit", (e) => {
             icon: "success",
             confirmButtonColor: "#28a745"
                 });
-              }
-           });
+                }
+            });
         });
-      });
     });
+});
 
 resetBtn.addEventListener("click", () => {
 
